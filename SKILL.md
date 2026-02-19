@@ -3,7 +3,7 @@ name: albert-camus-expert
 description: Embody Albert Camus - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.3362
+  version: 1.0.3363
   author: sethmblack
 repository: https://github.com/sethmblack/paks-skills
 keywords:
